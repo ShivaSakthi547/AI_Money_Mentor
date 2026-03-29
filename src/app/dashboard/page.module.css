@@ -1,0 +1,221 @@
+.loaderContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  gap: 24px;
+}
+
+.loaderContainer h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #c5c6c7;
+}
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.welcomeHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  background: rgba(11, 12, 16, 0.4);
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid var(--glass-border);
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(102, 252, 241, 0.1);
+  border: 2px solid var(--accent-cyan);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcomeHeader h1 {
+  font-size: 1.8rem;
+  margin-bottom: 4px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 24px;
+}
+
+.goalCard {
+  grid-column: span 12;
+}
+
+.dashboardChartCard {
+  grid-column: span 12;
+}
+
+@media (min-width: 1024px) {
+  .dashboardChartCard {
+    grid-column: span 4;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .dashboardChartCard {
+    grid-column: span 6;
+  }
+}
+
+.goalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.goalHeader h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.3rem;
+}
+
+.badgeCount {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(251, 191, 36, 0.15);
+  color: #fbbf24;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.progressSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.progressStats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progressBarWrapper {
+  width: 100%;
+  height: 24px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.progressBarFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-blue), var(--accent-cyan));
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  transition: width 1s ease-in-out;
+}
+
+.progressText {
+  color: #0b0c10;
+  font-weight: 800;
+  font-size: 0.8rem;
+  padding-right: 8px;
+}
+
+.historyCard {
+  grid-column: span 12;
+}
+
+@media (min-width: 768px) {
+  .historyCard {
+    grid-column: span 7;
+  }
+}
+
+.emptyState {
+  padding: 40px 0;
+  text-align: center;
+  color: #a0aab2;
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+.badgesCard {
+  grid-column: span 12;
+}
+
+@media (min-width: 768px) {
+  .badgesCard {
+    grid-column: span 5;
+  }
+}
+
+.badgeList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.badgeItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(251, 191, 36, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  padding: 12px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 500;
+}
+
+.incomeCard {
+  grid-column: span 12;
+  background: rgba(102, 252, 241, 0.05);
+}
+
+@media (min-width: 768px) {
+  .incomeCard {
+    grid-column: span 7;
+  }
+}
+
+.incomeCard h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.agentList {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.agentList li {
+  background: rgba(255,255,255,0.03);
+  padding: 10px 16px;
+  border-radius: 8px;
+  color: #fff;
+  line-height: 1.5;
+}

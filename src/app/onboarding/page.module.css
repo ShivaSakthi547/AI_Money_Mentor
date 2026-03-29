@@ -1,0 +1,158 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 60vh;
+  padding-top: 20px;
+}
+
+.formCard {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.progressHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #a0aab2;
+}
+
+.progressBar {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--accent-cyan);
+  transition: width 0.4s ease;
+}
+
+.stepContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 300px;
+}
+
+.stepContent h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #fff;
+}
+
+.stepContent p {
+  color: #a0aab2;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.currencyInput {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.currencyInput span {
+  position: absolute;
+  left: 16px;
+  color: #a0aab2;
+  font-weight: 600;
+}
+
+.currencyInput input {
+  padding-left: 32px;
+}
+
+.expenseGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.expenseInput {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.expenseInput label {
+  font-size: 0.85rem;
+  color: #c5c6c7;
+}
+
+.typeBtn {
+  flex: 1;
+  padding: 6px;
+  background: transparent;
+  border: 1px solid var(--glass-border);
+  color: #c5c6c7;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.typeActive {
+  background: rgba(102, 252, 241, 0.2);
+  border-color: var(--accent-cyan);
+  color: #fff;
+}
+
+.skillsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.skillBtn {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--glass-border);
+  color: #c5c6c7;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  font-size: 0.9rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.skillBtn:hover {
+  border-color: rgba(102, 252, 241, 0.3);
+  background: rgba(102, 252, 241, 0.05);
+}
+
+.skillSelected {
+  background: rgba(102, 252, 241, 0.2);
+  border-color: var(--accent-cyan);
+  color: #fff;
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid var(--glass-border);
+}
+
+.navBtn {
+  padding: 10px 16px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
